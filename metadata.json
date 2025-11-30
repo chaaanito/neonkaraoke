@@ -1,0 +1,5 @@
+{
+  "name": "NeonKaraoke",
+  "description": "A modern, distributed karaoke machine. Use your phone as a remote to queue songs and control playback on the main host screen. Powered by PeerJS and Dexie.",
+  "requestFramePermissions": []
+}
